@@ -1,7 +1,7 @@
 {
- "surum": "1.0.23",
- "url": "https://github.com/baran43777-creator/bilirkisi-indirme/releases/download/v1.0.23/BilirkisiAnalizSistemi-Windows.exe",
- "sha256": "ffdd119482ba03efb45c9c98dd7016a5b38b68d49a104bd685bed6be04dcc488",
+ "surum": "1.0.24",
+ "url": "https://github.com/baran43777-creator/bilirkisi-indirme/releases/download/v1.0.24/BilirkisiAnalizSistemi-Windows.exe",
+ "sha256": "ac4658ed34c1de3d6ae66c18eb15ba41d6772966e707f9a85214077a6abf325f",
  "notlar": "Yeni surum cikti. Guncelleme Dosyasini Indir butonuna tiklayip onar.bat dosyasini indirin, calistirin; program otomatik guncellenecektir.",
- "imza": "KOKRJFS1D1zcIrZnbKN8ra1o1m6JgnLCyo1OfMas41kMepDy-hR97M3kSgfPjkTYplb3S-1Ea7KmGVc0BL7GBg"
+ "imza": "bDnoHb36BCjVp6eqQbuYOypCyjlkqEf9EoOtEJl3i-b36pPuIowG79qg9gmc9O1OJIt1yDG0Ie1kmyet8sqcCQ"
 }
