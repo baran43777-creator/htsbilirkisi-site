@@ -1,4 +1,22 @@
 User-agent: *
 Allow: /
 
+# GitHub Pages ayni icerigi hem ".html" uzantili hem de uzantisiz yolda
+# sunuyor (ornek: /blog/hts-kaydi-nedir ve /blog/hts-kaydi-nedir.html
+# birebir ayni sayfa). Bu, arama motorlarinda yinelenen icerik/meta
+# aciklamasi uyarisina yol aciyor. "$" ile sadece uzantisiz (tam eslesen)
+# eski yol engelleniyor; .html surumu (kanonik) taranabilir kaliyor.
+Disallow: /blog/ayni-baz-cakismasi$
+Disallow: /blog/baz-istasyonu-adres-bulma$
+Disallow: /blog/baz-istasyonu-kapsama-alani$
+Disallow: /blog/baz-istasyonu-sorgulama$
+Disallow: /blog/cdr-analizi-nedir$
+Disallow: /blog/hts-itiraz-dilekcesi$
+Disallow: /blog/hts-kaydi-nedir$
+Disallow: /blog/imei-cihaz-degisikligi$
+Disallow: /blog/uyap-hts-raporu$
+Disallow: /gizlilik$
+Disallow: /guncelleme-sorunu$
+Disallow: /mesafeli-satis$
+
 Sitemap: https://htsbilirkisi.com/sitemap.xml
