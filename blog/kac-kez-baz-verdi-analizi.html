@@ -1,0 +1,108 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>"Kaç Kez Baz Verdi" Analizi Nedir ve HTS Raporunda Nasıl Kullanılır?</title>
+<meta name="description" content="Bir hattın belirli bir baz istasyonuna kaç kez sinyal verdiğini (kaç kez baz verdi) bulmak neden önemlidir? HTS raporunda bu analiz nasıl sunulur, hangi sonuçları destekler?">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://htsbilirkisi.com/blog/kac-kez-baz-verdi-analizi.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="&quot;Kaç Kez Baz Verdi&quot; Analizi Nedir ve HTS Raporunda Nasıl Kullanılır?"><meta property="og:description" content="Bir hattın belirli bir baz istasyonuna kaç kez sinyal verdiğini bulmak neden önemlidir? HTS raporunda bu analiz nasıl sunulur?">
+<meta property="og:url" content="https://htsbilirkisi.com/blog/kac-kez-baz-verdi-analizi.html">
+<meta property="og:image" content="https://htsbilirkisi.com/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="&quot;Kaç Kez Baz Verdi&quot; Analizi Nedir ve HTS Raporunda Nasıl Kullanılır?"><meta name="twitter:description" content="Bir hattın belirli bir baz istasyonuna kaç kez sinyal verdiğini bulmak neden önemlidir? HTS raporunda bu analiz nasıl sunulur?"><meta name="twitter:image" content="https://htsbilirkisi.com/assets/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "\"Kaç Kez Baz Verdi\" Analizi Nedir ve HTS Raporunda Nasıl Kullanılır?", "description": "Bir hattın belirli bir baz istasyonuna kaç kez sinyal verdiğini bulmak neden önemlidir? HTS raporunda bu analiz nasıl sunulur?", "inLanguage": "tr-TR", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://htsbilirkisi.com/blog/kac-kez-baz-verdi-analizi.html", "author": {"@type": "Person", "name": "Ozan Baran Yalçın", "jobTitle": "Adli Bilişim Bilirkişisi"}, "publisher": {"@type": "Organization", "name": "HTS Bilirkişi Analiz Sistemi", "url": "https://htsbilirkisi.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"\"Kaç kez baz verdi\" ne anlama gelir?","acceptedAnswer":{"@type":"Answer","text":"Bir telefon hattının, incelenen tarih aralığında belirli bir baz istasyonuna kaç ayrı iletişim kaydında (arama, SMS, veri) sinyal gönderdiğini gösteren sayımdır. Tek bir kayıt rastlantı olabilirken, yüksek tekrar sayısı o bölgeyle düzenli bir ilişkiye işaret eder."}},
+{"@type":"Question","name":"Bir şüphelinin birden çok baza sinyal vermesi normal midir?","acceptedAnswer":{"@type":"Answer","text":"Evet, günlük hareket (ev, iş, yol güzergahı) nedeniyle birçok farklı baza düşük sayıda sinyal vermek olağandır. Dikkat çeken durum, belirli bir baza orantısız şekilde yüksek tekrarla ve belirli saat/tarih aralıklarında yoğunlaşan sinyal örüntüsüdür."}},
+{"@type":"Question","name":"Bu sayım tek başına konum kanıtı mıdır?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Sayım, baz istasyonunun kapsama alanı ve belirsizlik payıyla birlikte değerlendirilmelidir; kişinin o bazın kapsama alanındaki herhangi bir noktada olabileceğini gösterir, kesin bir adres belirlemez."}}
+]}</script>
+<style>
+:root{--laci:#152a55;--laci2:#0e1f42;--laci3:#0a1730;--altin:#e4bb52;--altin2:#f2d383;--ak:#eef2fa;--gri:#9fb0d0;--gri2:#c7d2e6;--yesil:#2fbf71;--kart:#152747}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--laci3);color:var(--ak);line-height:1.75}
+a{color:var(--altin);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--laci2);border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:9}
+.nav{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-weight:800;color:var(--altin);font-size:17px}
+.nav a{color:var(--gri2);font-size:14px}.nav .sag{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.wrap{max-width:820px;margin:0 auto;padding:34px 20px 60px}
+.kirinti{font-size:13px;color:var(--gri);margin-bottom:18px}
+h1{font-size:30px;line-height:1.25;margin:6px 0 10px}
+h2{color:var(--altin2);font-size:21px;margin:28px 0 10px}
+p{margin:12px 0;color:var(--gri2)}
+ul,ol{margin:12px 0 12px 22px;color:var(--gri2)}li{margin:6px 0}
+.tarih{color:var(--gri);font-size:13px;margin-bottom:20px}
+.cta{background:linear-gradient(135deg,var(--laci),#204273);border:1px solid rgba(228,187,82,.25);border-radius:16px;padding:26px;margin:34px 0;text-align:center}
+.cta h3{color:var(--ak);font-size:20px;margin-bottom:8px}
+.btn{display:inline-block;background:var(--altin);color:var(--laci2);font-weight:800;padding:12px 22px;border-radius:10px;margin-top:12px}
+.btn:hover{text-decoration:none;background:var(--altin2)}
+.sss dt{font-weight:700;color:var(--ak);margin-top:14px}
+.sss dd{margin:4px 0 0 0;color:var(--gri2)}
+.uyari{background:var(--kart);border:1px solid rgba(228,187,82,.2);border-radius:12px;padding:16px 18px;margin:18px 0}
+.yazar{display:flex;gap:14px;align-items:flex-start;background:var(--kart);border-radius:12px;padding:18px;margin-top:30px}
+.yazar .av{width:46px;height:46px;border-radius:50%;background:var(--altin);color:var(--laci2);font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.yazar b{color:var(--ak)}
+.ilgili{border-top:1px solid rgba(255,255,255,.08);margin-top:36px;padding-top:20px}
+.ilgili a{display:block;padding:6px 0}
+footer{background:var(--laci2);border-top:1px solid rgba(255,255,255,.07);color:var(--gri);font-size:13px;text-align:center;padding:26px 20px}
+</style></head><body>
+<header><nav class="nav">
+<a class="logo" href="https://htsbilirkisi.com/">⚖️ HTS Bilirkişi Analiz Sistemi</a>
+<span class="sag">
+<a href="https://htsbilirkisi.com/">Ana Sayfa</a>
+<a href="https://htsbilirkisi.com/blog/">Blog</a>
+<a href="https://htsbilirkisi.com/#fiyat">Fiyatlar</a>
+<a href="https://htsbilirkisi.com/#indir">Ücretsiz Dene</a>
+</span></nav></header>
+<div class="wrap">
+<div class="kirinti"><a href="https://htsbilirkisi.com/">Ana Sayfa</a> › <a href="https://htsbilirkisi.com/blog/">Blog</a> › "Kaç Kez Baz Verdi" Analizi</div>
+<h1>"Kaç Kez Baz Verdi" Analizi Nedir ve HTS Raporunda Nasıl Kullanılır?</h1>
+<div class="tarih">Yayın tarihi: 2026-12-14 · Güncelleme: 2026-12-14 · Yazar: Ozan Baran Yalçın, Adli Bilişim Bilirkişisi</div>
+
+<p>HTS incelemelerinde sık karşılaşılan bir soru şudur: "Bu şüpheli, olay yerindeki baz istasyonuna kaç kez sinyal vermiş?" Tek bir kayıt genellikle yeterli değildir; asıl anlamlı olan, belirli bir baz istasyonuyla <b>tekrar eden, düzenli bir ilişkinin</b> olup olmadığıdır. Bu yazıda "kaç kez baz verdi" analizinin ne olduğunu, hangi sorularda işe yaradığını ve bir HTS bilirkişi raporunda nasıl sunulması gerektiğini anlatıyoruz.</p>
+
+<h2>"Kaç kez baz verdi" ne demektir?</h2>
+<p>Bir HTS dökümünde her iletişim kaydının (arama, SMS, veri bağlantısı) yanında, o kaydın bağlandığı baz istasyonu bilgisi bulunur. "Kaç kez baz verdi" analizi, incelenen tarih aralığında bir numaranın belirli bir baza <b>kaç ayrı kayıtta</b> sinyal verdiğini sayar. Bu sayım, tek başına bir rastlantıyla sık tekrar eden bir örüntüyü birbirinden ayırmayı sağlar.</p>
+
+<h2>Neden önemlidir?</h2>
+<p>Bir numaranın bir baza yalnızca bir veya iki kez sinyal vermesi, günlük hareket içinde rastlantısal olabilir. Ancak aynı baza <b>onlarca kez, belirli saatlerde ve belirli bir tarih aralığında yoğunlaşan</b> bir sinyal örüntüsü, o bölgeyle düzenli bir ilişkiye işaret eder. Bu bilgi özellikle şu sorularda kullanılır:</p>
+<ul>
+<li>Şüpheli, olay yerinin yakınında düzenli olarak mı bulunuyor, yoksa olay günü tek seferlik mi geçmiş?</li>
+<li>İki şüphelinin aynı bölgede (aynı baz istasyonunda) ne sıklıkla çakıştığı — olası buluşma örüntüsü.</li>
+<li>Bir numaranın "ikametgah" veya "iş yeri" bazı olarak kabul edilip edilemeyeceği (yüksek tekrarlı, gece/gündüz saatlerine yayılan sinyal örüntüsü).</li>
+</ul>
+
+<h2>HTS raporunda nasıl sunulur?</h2>
+<p>İyi bir HTS bilirkişi raporunda bu analiz yalnızca bir sayı olarak değil, bağlamıyla birlikte sunulmalıdır:</p>
+<ol>
+<li>İlgili baz istasyonunun kimlik bilgisi (hücre kodu/konum) ve kapsama alanı belirtilir.</li>
+<li>Numaranın bu baza toplam kaç kez sinyal verdiği sayılır.</li>
+<li>Bu sinyallerin tarih/saat dağılımı (ör. hep hafta içi mesai saatlerinde mi, hep gece mi) incelenir.</li>
+<li>Aynı baza sinyal veren başka şüpheli/müşteki numaraları varsa, çakışan tarihler ayrıca vurgulanır.</li>
+<li>Sonuç, baz istasyonunun kapsama alanı ve belirsizlik payıyla birlikte, temkinli bir dille yazılır.</li>
+</ol>
+
+<h2>Dikkat edilmesi gereken sınırlar</h2>
+<div class="uyari"><p style="margin:0">Yüksek tekrar sayısı tek başına "bu kişi burada yaşıyor/çalışıyor" ya da "bu kişi olay yerindeydi" anlamına gelmez. Baz istasyonunun kapsama alanı genellikle birkaç yüz metre ile birkaç kilometre arasında değişebilir; bu nedenle bulgu, kapsama alanı büyüklüğü ve diğer delillerle birlikte, olası alternatif açıklamalar göz önünde bulundurularak yorumlanmalıdır.</p></div>
+
+<h2>Programla otomatik hesaplama</h2>
+<p><a href="https://htsbilirkisi.com/">HTS Bilirkişi Analiz Sistemi</a>, yüklenen HTS dosyalarındaki tüm kayıtları tarayarak her numaranın her baz istasyonuna kaç kez sinyal verdiğini otomatik hesaplar ve bu bilgiyi korelasyon/konum sorgusu bulgularında, hangi şüphelinin ilgili baza kaç kez sinyal verdiği belirtilerek rapora ekler. Binlerce satırı elle saymak yerine, sonuç saniyeler içinde ve delil izine bağlı biçimde çıkar. Program çevrimdışı çalışır; veriler bilgisayarınızdan çıkmaz.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+<dl class="sss">
+<dt>"Kaç kez baz verdi" ne anlama gelir?</dt>
+<dd>Bir telefon hattının, incelenen tarih aralığında belirli bir baz istasyonuna kaç ayrı iletişim kaydında sinyal gönderdiğini gösteren sayımdır.</dd>
+<dt>Bir şüphelinin birden çok baza sinyal vermesi normal midir?</dt>
+<dd>Evet, günlük hareket nedeniyle birçok farklı baza düşük sayıda sinyal vermek olağandır; dikkat çeken durum belirli bir baza orantısız yüksek tekrardır.</dd>
+<dt>Bu sayım tek başına konum kanıtı mıdır?</dt>
+<dd>Hayır, baz istasyonunun kapsama alanı ve belirsizlik payıyla birlikte değerlendirilmelidir.</dd>
+</dl>
+
+<div class="cta"><h3>Baz istasyonu tekrar analizini otomatik çıkarın</h3>
+<p>HTS kayıtlarını içe aktarın; her numaranın her baza kaç kez sinyal verdiğini otomatik hesaplayın, mahkemeye hazır rapor alın.</p>
+<a class="btn" href="https://htsbilirkisi.com/#indir">7 Gün Ücretsiz Deneyin →</a></div>
+
+<div class="yazar"><div class="av">⚖️</div><div><b>Ozan Baran Yalçın</b> — Adli bilişim bilirkişisi. HTS/iletişim kayıtları, baz istasyonu, konum ve korelasyon analizleri üzerine çalışır; bu yazı dizisi sahadaki bilirkişilik tecrübesine dayanır.</div></div>
+
+<div class="ilgili"><h2>İlgili yazılar</h2><a href="https://htsbilirkisi.com/blog/baz-istasyonu-sorgulama.html">→ Baz İstasyonu Sorgulama ve Konum Analizi Nasıl Yapılır?</a><a href="https://htsbilirkisi.com/blog/baz-istasyonu-kapsama-alani.html">→ Baz İstasyonu Kapsama Alanı Ne Kadar Geniştir?</a><a href="https://htsbilirkisi.com/blog/ayni-baz-cakismasi.html">→ Aynı Baz İstasyonu Çakışması Nedir?</a><a href="https://htsbilirkisi.com/blog/baz-istasyonu-adres-bulma.html">→ Baz İstasyonu Koordinatından Adres Bulma — Konum Tespiti Rehberi</a></div>
+</div>
+<footer>© 2026 HTS Bilirkişi Analiz Sistemi · <a href="https://htsbilirkisi.com/">htsbilirkisi.com</a> · Adli bilişim / HTS analiz ve raporlama programı</footer></body></html>
