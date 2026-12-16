@@ -1,0 +1,112 @@
+<!DOCTYPE html><html lang="tr"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Şüpheliye Ait Başka Hat (Numara) Tespiti HTS Analizinde Nasıl Yapılır?</title>
+<meta name="description" content="Bir şüphelinin üzerine kayıtlı başka hatlar HTS/IMEI eşleştirmesiyle nasıl ortaya çıkarılır? Çoklu numara kullanımı bir raporda neden önemlidir ve nasıl sunulmalıdır?">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://htsbilirkisi.com/blog/baska-hat-tespiti.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Şüpheliye Ait Başka Hat (Numara) Tespiti HTS Analizinde Nasıl Yapılır?"><meta property="og:description" content="Bir şüphelinin üzerine kayıtlı başka hatlar IMEI eşleştirmesiyle nasıl ortaya çıkarılır? Çoklu numara kullanımı raporda neden önemlidir?">
+<meta property="og:url" content="https://htsbilirkisi.com/blog/baska-hat-tespiti.html">
+<meta property="og:image" content="https://htsbilirkisi.com/assets/og-image.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Şüpheliye Ait Başka Hat (Numara) Tespiti HTS Analizinde Nasıl Yapılır?"><meta name="twitter:description" content="Bir şüphelinin üzerine kayıtlı başka hatlar IMEI eşleştirmesiyle nasıl ortaya çıkarılır?"><meta name="twitter:image" content="https://htsbilirkisi.com/assets/og-image.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Şüpheliye Ait Başka Hat (Numara) Tespiti HTS Analizinde Nasıl Yapılır?", "description": "Bir şüphelinin üzerine kayıtlı başka hatlar IMEI eşleştirmesiyle nasıl ortaya çıkarılır? Çoklu numara kullanımı raporda neden önemlidir?", "inLanguage": "tr-TR", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "mainEntityOfPage": "https://htsbilirkisi.com/blog/baska-hat-tespiti.html", "author": {"@type": "Person", "name": "Ozan Baran Yalçın", "jobTitle": "Adli Bilişim Bilirkişisi"}, "publisher": {"@type": "Organization", "name": "HTS Bilirkişi Analiz Sistemi", "url": "https://htsbilirkisi.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Üzerine kayıtlı başka hat nasıl tespit edilir?","acceptedAnswer":{"@type":"Answer","text":"En güvenilir yöntem IMEI (cihaz) eşleştirmesidir: bir numaranın kullandığı cihazın IMEI'si, aynı dönemde başka bir numarayla da eşleşiyorsa, bu iki numaranın aynı kişi/cihaz tarafından kullanıldığına işaret eder. T.C. kimlik veya ad-soyad sorgusu da aynı kişi adına kayıtlı başka hatları ortaya çıkarabilir."}},
+{"@type":"Question","name":"Bir numaranın birden fazla cihazda görünmesi ne anlama gelir?","acceptedAnswer":{"@type":"Answer","text":"Tek başına normal olabilir (telefon değişimi, çift SIM). Dikkat çeken durum, aynı numaranın farklı dönemlerde farklı IMEI'lerle ama örtüşmeyen tarih aralıklarıyla görünmesi ya da aynı IMEI'nin birden fazla numarayla aynı anda aktif olmasıdır."}},
+{"@type":"Question","name":"Başka hat tespiti tek başına kimlik kanıtı mıdır?","acceptedAnswer":{"@type":"Answer","text":"Hayır. IMEI ve numara eşleşmesi güçlü bir bağlantı emaresidir ama cihaz el değiştirmiş, SIM başkası tarafından kullanılmış olabilir; bulgu diğer delillerle birlikte, temkinli bir dille değerlendirilmelidir."}}
+]}</script>
+<style>
+:root{--laci:#152a55;--laci2:#0e1f42;--laci3:#0a1730;--altin:#e4bb52;--altin2:#f2d383;--ak:#eef2fa;--gri:#9fb0d0;--gri2:#c7d2e6;--yesil:#2fbf71;--kart:#152747}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,Arial,sans-serif;background:var(--laci3);color:var(--ak);line-height:1.75}
+a{color:var(--altin);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--laci2);border-bottom:1px solid rgba(255,255,255,.08);position:sticky;top:0;z-index:9}
+.nav{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.logo{font-weight:800;color:var(--altin);font-size:17px}
+.nav a{color:var(--gri2);font-size:14px}.nav .sag{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}
+.wrap{max-width:820px;margin:0 auto;padding:34px 20px 60px}
+.kirinti{font-size:13px;color:var(--gri);margin-bottom:18px}
+h1{font-size:30px;line-height:1.25;margin:6px 0 10px}
+h2{color:var(--altin2);font-size:21px;margin:28px 0 10px}
+h3{color:var(--altin2);font-size:18px;margin:22px 0 8px}
+p{margin:12px 0;color:var(--gri2)}
+ul,ol{margin:12px 0 12px 22px;color:var(--gri2)}li{margin:6px 0}
+.tarih{color:var(--gri);font-size:13px;margin-bottom:20px}
+.cta{background:linear-gradient(135deg,var(--laci),#204273);border:1px solid rgba(228,187,82,.25);border-radius:16px;padding:26px;margin:34px 0;text-align:center}
+.cta h3{color:var(--ak);font-size:20px;margin-bottom:8px}
+.btn{display:inline-block;background:var(--altin);color:var(--laci2);font-weight:800;padding:12px 22px;border-radius:10px;margin-top:12px}
+.btn:hover{text-decoration:none;background:var(--altin2)}
+.sss dt{font-weight:700;color:var(--ak);margin-top:14px}
+.sss dd{margin:4px 0 0 0;color:var(--gri2)}
+.uyari{background:var(--kart);border:1px solid rgba(228,187,82,.2);border-radius:12px;padding:16px 18px;margin:18px 0}
+.yazar{display:flex;gap:14px;align-items:flex-start;background:var(--kart);border-radius:12px;padding:18px;margin-top:30px}
+.yazar .av{width:46px;height:46px;border-radius:50%;background:var(--altin);color:var(--laci2);font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px}
+.yazar b{color:var(--ak)}
+.ilgili{border-top:1px solid rgba(255,255,255,.08);margin-top:36px;padding-top:20px}
+.ilgili a{display:block;padding:6px 0}
+footer{background:var(--laci2);border-top:1px solid rgba(255,255,255,.07);color:var(--gri);font-size:13px;text-align:center;padding:26px 20px}
+</style></head><body>
+<header><nav class="nav">
+<a class="logo" href="https://htsbilirkisi.com/">⚖️ HTS Bilirkişi Analiz Sistemi</a>
+<span class="sag">
+<a href="https://htsbilirkisi.com/">Ana Sayfa</a>
+<a href="https://htsbilirkisi.com/blog/">Blog</a>
+<a href="https://htsbilirkisi.com/#fiyat">Fiyatlar</a>
+<a href="https://htsbilirkisi.com/#indir">Ücretsiz Dene</a>
+</span></nav></header>
+<div class="wrap">
+<div class="kirinti"><a href="https://htsbilirkisi.com/">Ana Sayfa</a> › <a href="https://htsbilirkisi.com/blog/">Blog</a> › Başka Hat Tespiti</div>
+<h1>Şüpheliye Ait Başka Hat (Numara) Tespiti HTS Analizinde Nasıl Yapılır?</h1>
+<div class="tarih">Yayın tarihi: 2026-12-14 · Güncelleme: 2026-12-14 · Yazar: Ozan Baran Yalçın, Adli Bilişim Bilirkişisi</div>
+
+<p>Bir dosyada incelenen numara çoğu zaman şüphelinin kullandığı <b>tek</b> hat değildir. Aynı kişi, aynı dönemde veya farklı dönemlerde başka numaralar da kullanmış olabilir — bazen kendi adına, bazen yakınlarının adına kayıtlı hatlarla. Bu yazıda, bir HTS analizinde "üzerine kayıtlı başka hat" bilgisinin nasıl ortaya çıkarıldığını, hangi yöntemlerin güvenilir olduğunu ve bu bulgunun rapora nasıl taşınması gerektiğini anlatıyoruz.</p>
+
+<h2>"Başka hat" tespiti ne anlama gelir?</h2>
+<p>Başka hat tespiti, incelenen bir şüphelinin, dosyada doğrudan yer alan numara dışında <b>kendi üzerine veya aynı cihazla kullandığı başka numaraların</b> ortaya çıkarılmasıdır. Bu, bir soruşturmada sıkça karşılaşılan şu sorulara cevap arar:</p>
+<ul>
+<li>Şüpheli, incelenen numarayı bir süre kullanmayı bırakıp başka bir hatla mı devam etmiş?</li>
+<li>Aynı cihaz (telefon), farklı zamanlarda birden fazla numarayla mı kullanılmış?</li>
+<li>Şüphelinin T.C. kimlik numarası veya ad-soyadıyla kayıtlı, dosyada henüz geçmeyen başka hatlar var mı?</li>
+</ul>
+
+<h2>Tespit için kullanılan iki temel yöntem</h2>
+<h3>1) IMEI (cihaz) eşleştirmesi</h3>
+<p>Her HTS kaydında, kullanılan cihazın IMEI numarası da yer alır. Bir numaranın kullandığı IMEI, aynı veya yakın tarih aralığında <b>başka bir numarayla da eşleşiyorsa</b>, bu iki numaranın aynı cihaz — dolayısıyla büyük olasılıkla aynı kişi — tarafından kullanıldığına işaret eder. Bu yöntemin gücü, numaranın kime kayıtlı olduğundan bağımsız çalışmasıdır: numara başkasının adına alınmış olsa bile, cihaz izi değişmez.</p>
+<h3>2) T.C. kimlik / ad-soyad sorgusu</h3>
+<p>Numara sahipliği sorgusuyla şüphelinin T.C. kimlik numarası veya tam adı tespit edildiğinde, aynı kimlik/ad üzerine kayıtlı <b>başka hatlar</b> da sorgu sonucunda görünebilir. Bu, IMEI eşleştirmesinden farklı bir kanıt türüdür ve ikisi birlikte değerlendirildiğinde bulgu daha güçlü hale gelir. Bu konuyu daha ayrıntılı ele aldığımız <a href="https://htsbilirkisi.com/blog/tc-isimden-numara-bulma.html">T.C./isimden numara bulma</a> yazımıza da bakabilirsiniz.</p>
+
+<h2>Neden tek bir yönteme güvenilmemeli?</h2>
+<p>İki yöntem de tek başına kesin değildir. Numara kaydı, SIM'in bir başkasının adına alınmış olması nedeniyle yanıltıcı olabilir; IMEI eşleşmesi ise cihazın el değiştirmesi (satılması, ödünç verilmesi) ihtimaliyle sınırlıdır. Bu yüzden sağlam bir HTS raporu, her iki bulguyu <b>çapraz kontrol ederek</b> sunar: hem kimlik/ad üzerinden hem cihaz üzerinden aynı sonuca ulaşılıyorsa, bağlantı iddiası güçlenir.</p>
+
+<h2>Raporda nasıl sunulmalı?</h2>
+<p>Bir HTS bilirkişi raporunda başka hat bulgusu şu unsurlarla birlikte yazılmalıdır:</p>
+<ol>
+<li>Tespit edilen başka numara(lar) ve bu numaranın hangi yöntemle (IMEI eşleşmesi mi, kimlik sorgusu mu) bulunduğu açıkça belirtilir.</li>
+<li>Numaraların aktif olduğu tarih aralıkları karşılaştırılır — örtüşen mi, ardışık mı (biri bitince diğeri mi başlamış) olduğu vurgulanır.</li>
+<li>Birden fazla şüpheli/cihaz söz konusuysa, "diğer cihaz(lar) kime ait" bilgisi ayrı ayrı gösterilir; tek cihazlı/çift SIM gibi sıradan durumlar gereksiz yere öne çıkarılmaz.</li>
+<li>Sonuç cümlesi, bulgunun gücünü abartmadan, kapsama alanı ve kayıt sınırlarıyla birlikte temkinli yazılır.</li>
+</ol>
+<div class="uyari"><p style="margin:0">Başka hat tespiti tek başına kimlik kanıtı değildir. Bir cihaz el değiştirmiş, bir SIM başka biri tarafından kullanılmış olabilir. Bulgu; tarih örtüşmesi, diğer iletişim kayıtlarıyla tutarlılık ve varsa tanık/kamera gibi destekleyici delillerle birlikte değerlendirilmelidir.</p></div>
+
+<h2>Programla otomatik tespit</h2>
+<p><a href="https://htsbilirkisi.com/">HTS Bilirkişi Analiz Sistemi</a>, yüklenen HTS ve IMEI kayıtlarını tarayarak her şüpheli için üzerine kayıtlı başka hatları ve aynı cihazı paylaşan numaraları otomatik olarak eşleştirir; bu eşleştirme numaranın dosyaya nasıl girdiğinden (doğrudan mı, sorgu ile mi) bağımsız çalışır. Sonuç, "Üzerine Kayıtlı Başka Hat(lar)" ve "Diğer Cihaz(lar) Kime Ait" başlıklarıyla rapor tablolarına otomatik eklenir — binlerce satırı elle karşılaştırmaya gerek kalmaz. Program çevrimdışı çalışır; veriler bilgisayarınızdan çıkmaz.</p>
+
+<h2>Sık Sorulan Sorular</h2>
+<dl class="sss">
+<dt>Üzerine kayıtlı başka hat nasıl tespit edilir?</dt>
+<dd>En güvenilir yöntem IMEI eşleştirmesidir; T.C. kimlik veya ad-soyad sorgusu da aynı kişi adına kayıtlı başka hatları ortaya çıkarabilir.</dd>
+<dt>Bir numaranın birden fazla cihazda görünmesi ne anlama gelir?</dt>
+<dd>Tek başına normal olabilir; dikkat çeken durum örtüşmeyen tarih aralıklarıyla farklı IMEI'ler görünmesi ya da aynı IMEI'nin birden fazla numarayla aynı anda aktif olmasıdır.</dd>
+<dt>Başka hat tespiti tek başına kimlik kanıtı mıdır?</dt>
+<dd>Hayır, cihaz el değiştirmiş veya SIM başkası tarafından kullanılmış olabilir; bulgu diğer delillerle birlikte değerlendirilmelidir.</dd>
+</dl>
+
+<div class="cta"><h3>Başka hat ve cihaz eşleştirmesini otomatik çıkarın</h3>
+<p>HTS ve IMEI kayıtlarını içe aktarın; şüphelinin üzerine kayıtlı başka hatları ve paylaşılan cihazları otomatik tespit edin, mahkemeye hazır rapor alın.</p>
+<a class="btn" href="https://htsbilirkisi.com/#indir">7 Gün Ücretsiz Deneyin →</a></div>
+
+<div class="yazar"><div class="av">⚖️</div><div><b>Ozan Baran Yalçın</b> — Adli bilişim bilirkişisi. HTS/iletişim kayıtları, baz istasyonu, konum ve korelasyon analizleri üzerine çalışır; bu yazı dizisi sahadaki bilirkişilik tecrübesine dayanır.</div></div>
+
+<div class="ilgili"><h2>İlgili yazılar</h2><a href="https://htsbilirkisi.com/blog/tc-isimden-numara-bulma.html">→ T.C. Kimlik / İsimden Numara Bulma Nasıl Yapılır?</a><a href="https://htsbilirkisi.com/blog/imei-cihaz-degisikligi.html">→ IMEI ile Cihaz Değişikliği Tespiti</a><a href="https://htsbilirkisi.com/blog/cdr-analizi-nedir.html">→ CDR Analizi Nedir?</a><a href="https://htsbilirkisi.com/blog/kac-kez-baz-verdi-analizi.html">→ "Kaç Kez Baz Verdi" Analizi Nedir?</a></div>
+</div>
+<footer>© 2026 HTS Bilirkişi Analiz Sistemi · <a href="https://htsbilirkisi.com/">htsbilirkisi.com</a> · Adli bilişim / HTS analiz ve raporlama programı</footer></body></html>
